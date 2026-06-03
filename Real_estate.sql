@@ -2,14 +2,8 @@
  * Ad hoc tasks
  *
  * Author: Harbunova Aliaksandra
- * Date:
-*/
-
--- Task 1: Listing activity time
 -- Identify anomalous values (outliers) using percentiles:
---hjhjhjh
 -- Find the ids of listings that do not contain outliers; also keep missing data:
-
 -- Identify anomalous values (outliers) using percentiles:
 
 --name: Query 1
@@ -71,13 +65,8 @@ GROUP BY ct_obl, active_categoty
 ORDER BY ct_obl, active_categoty;
 
 
--- Task 2: Seasonality of listings
 -- Identify anomalous values (outliers) using percentiles:
-
 -- Find the ids of listings that do not contain outliers; also keep missing data:
-
--- Continue the query here
--- Use the listing ids (CTE filtered_id) that do not contain outliers when analyzing the data
 
 ----name: Query 2
 set lc_time = 'ru_RU';
